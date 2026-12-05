@@ -5,9 +5,8 @@
     <td align="center">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png"
            alt="JavaScript Logo" width="125">
-    </td>
     <td align="center">
-      <span style="width=10; height=25;" >│</span>
+      <span style="display: inline-block; font-size: 40px; font-weight: 300; color: #888; line-height: 1;">│</span>
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
@@ -28,11 +27,9 @@
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png"
            alt="JavaScript Logo" width="125">
     </td>
-
     <td align="center">
       <span style="display: inline-block; font-size: 40px; font-weight: 300; color: #888; line-height: 1;">│</span>
     </td>
-
     <td align="center">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
            alt="Node.js Logo" width="180">
