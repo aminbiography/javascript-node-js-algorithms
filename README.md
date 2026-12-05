@@ -2,12 +2,16 @@
 
 <p align="center">  
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png" alt="avaScript Logo" width="125">
+   
+  <span class="separator"> 
   .separator {
   color: #888888;
   font-size: 20px;
   font-weight: 300;
   margin: 0 10px;
 }
+  </span>
+    
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
 </p>
      
