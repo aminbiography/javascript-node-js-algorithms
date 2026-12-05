@@ -5,11 +5,11 @@
    
   <span class="separator"> 
   .separator {
-  color: #888888;
-  font-size: 20px;
-  font-weight: 300;
+  display: inline-block;
+  height: 20px;
+  border-left: 2px solid #888;
   margin: 0 10px;
-}
+  }
   </span>
     
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
