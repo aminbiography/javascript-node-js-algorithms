@@ -7,7 +7,7 @@
            alt="JavaScript Logo" width="125">
     </td>
     <td align="center">
-      <span style {width=10; height=25;}>│</span>
+      <span style="width=10; height=25;" >│</span>
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
