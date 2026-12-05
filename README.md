@@ -14,6 +14,21 @@
     
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
 </p>
+
+
+
+
+<h1 align="center">aminbiograph | Repository No. 06</h1>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png"
+       alt="JavaScript Logo" width="125">
+
+  <span style="display: inline-block; height: 100px; border-left: 2px solid #888; margin: 0 20px; vertical-align: middle;"></span>
+
+  <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
+       alt="Node.js Logo" width="180">
+</p>
      
 ---
 
