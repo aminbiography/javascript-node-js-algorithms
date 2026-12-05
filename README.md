@@ -31,20 +31,20 @@ It contains practical JavaScript implementations, HTML-based demonstrations, pro
 
 The primary objective is to develop a stronger understanding of JavaScript algorithm through hands-on programming practice.
 
-## Original Repositories
+## Repository Collection
 
-This consolidated repository brings together the following six projects:
+This repository consolidates six JavaScript practice projects into one organized collection. Each project is maintained in its own directory.
 
-|  No. | Repository                          | Source                                                                                  |
-| :--: | ----------------------------------- | --------------------------------------------------------------------------------------- |
-|  01  | JavaScript Algorithms Practice 01   | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-01)   |
-|  02  | JavaScript Algorithms Practice 02   | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-02)   |
-|  03  | JavaScript Algorithms Practice 03   | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-03)   |
-| 03-A | JavaScript Algorithms Practice 03-a | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-03-a) |
-|  04  | JavaScript Algorithms Practice 04   | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-04)   |
-|  05  | JavaScript Algorithms Practice 05   | [View Repository](https://github.com/aminbiography/javascript-algorithms-practice-05)   |
+|  No. | Repository                          | Directory |
+| :--: | ----------------------------------- | :-------- |
+|  01  | JavaScript Algorithms Practice 01   | [Explore](./JavaScript-Algorithms-Practice-01/) |
+|  02  | JavaScript Algorithms Practice 02   | [Explore](./JavaScript-Algorithms-Practice-02/) |
+|  03  | JavaScript Algorithms Practice 03   | [Explore](./JavaScript-Algorithms-Practice-03/) |
+| 03-A | JavaScript Algorithms Practice 03-A | [Explore](./JavaScript-Algorithms-Practice-03-a/) |
+|  04  | JavaScript Algorithms Practice 04   | [Explore](./JavaScript-Algorithms-Practice-04/) |
+|  05  | JavaScript Algorithms Practice 05   | [Explore](./JavaScript-Algorithms-Practice-05/) |
 
-All six projects are now maintained together as Repository No. 06.
+All six practice collections are organized within this repository as Repository No. 06.
 
 ## Repository Structure
 
