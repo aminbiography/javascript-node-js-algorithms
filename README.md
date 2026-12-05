@@ -2,6 +2,7 @@
 
 <p align="center">  
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png" alt="avaScript Logo" width="125">
+  |
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
 </p>
      
