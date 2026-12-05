@@ -178,9 +178,9 @@ Open the corresponding HTML files in a web browser to explore browser-based Java
 
 ## Purpose
 
-This repository is maintained as a personal learning and programming practice resource.
+This repository is maintained as an educational resource and a programming practice platform.
 
-By bringing multiple JavaScript practice projects together, it provides a centralized collection of coding exercises and algorithm implementations for continuous learning, experimentation, and improvement.
+By bringing multiple JavaScript practice projects together, it provides a centralized collection of coding exercises and algorithm implementations for continuous practice, experimentation, and improvement.
 
 ## Author
 
