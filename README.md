@@ -17,7 +17,7 @@
 
 ---
 
-# JavaScript | Node.js | Algorithms
+<h1 align="center">JavaScript | Node.js | Algorithms</h1>
 
 A collection of JavaScript programming exercises, algorithm implementations, and practical coding examples designed to strengthen programming algorithms, logical thinking, and problem-solving skills using JavaScript and Node.js.
 
