@@ -17,7 +17,7 @@
 
 ---
 
-# JavaScript Node.js Algorithms
+# JavaScript | Node.js | Algorithms
 
 A collection of JavaScript algorithm examples designed to practice programming logic, problem-solving, and fundamental algorithmic concepts using Node.js.
 
