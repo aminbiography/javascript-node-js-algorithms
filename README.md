@@ -27,14 +27,15 @@
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png"
            alt="JavaScript Logo" width="125">
     </td>
-    <!-- Vertical Separator -->
-    <td width="2" bgcolor="#888888"></td>
+    <td align="center" valign="middle">
+      <h1>|</h1>
+    </td>
     <td align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
     </td>
   </tr>
 </table>
-     
+
 ---
 
 # JavaScript Node.js Algorithms
