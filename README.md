@@ -1,25 +1,5 @@
 <h1 align="center">aminbiograph | Repository No. 06</h1>
 
-<p align="center">  
-  <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png" alt="avaScript Logo" width="125">
-   
-  <span class="separator"> 
-  .separator {
-  display: inline-block;
-  height: 20px;
-  border-left: 2px solid #888;
-  margin: 0 10px;
-  }
-  </span>
-    
-  <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg" alt="Node.js Logo" width="180">
-</p>
-
-
-
-
-<h1 align="center">aminbiograph | Repository No. 06</h1>
-
 <table align="center">
   <tr>
     <td align="center">
@@ -27,7 +7,7 @@
            alt="JavaScript Logo" width="125">
     </td>
     <td align="center">
-      <span>│</span>
+      <span style: width=10; height=25;>│</span>
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
