@@ -1,26 +1,5 @@
 <h1 align="center">aminbiograph | Repository No. 06</h1>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png"
-           alt="JavaScript Logo" width="125">
-    <td align="center">
-      <span style="display: inline-block; font-size: 40px; font-weight: 300; color: #888; line-height: 1;">│</span>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/Node.js.jpg"
-           alt="Node.js Logo" width="180">
-    </td>
-  </tr>
-</table>
-
-
-
-
-
-<h1 align="center">aminbiograph | Repository No. 06</h1>
-
 <table align="center" border="0" cellpadding="15">
   <tr>
     <td align="center" valign="middle">
