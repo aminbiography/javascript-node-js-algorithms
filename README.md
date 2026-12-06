@@ -1,4 +1,9 @@
-<h1 align="center">aminbiograph | Repository No. 06</h1>  
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-06-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 06">
+  <img src="https://img.shields.io/badge/Development-JavaScript%20%26%20Node.js-purple?style=for-the-badge" alt="JavaScript & Node.js Development">
+</p>
+
+---
 
 <table align="center" border="0" cellpadding="15">
   <tr>
