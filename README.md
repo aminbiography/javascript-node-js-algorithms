@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-06-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 06">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-07-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 07">
   <img src="https://img.shields.io/badge/Development-JavaScript%20%26%20Node.js-purple?style=for-the-badge&labelColor=green" alt="JavaScript & Node.js Development">
 </p>
 
